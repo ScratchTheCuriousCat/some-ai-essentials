@@ -1,2 +1,13 @@
-# some-ai-essentials
-Download some essential python libraries for AI (such as torch, torchaudio, pillow, etc.)
+# Some Artificial Intelligence Essentials
+Download some of the Artificial Intelligence libraries.
+
+Here's a list of the libraries that will be downloaded:
+```list
+torch
+torchaudio
+torchvision
+pillow
+unsloth
+matplotlib
+tensorflow
+```
